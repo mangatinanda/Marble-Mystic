@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="20%" r="90%">
+      <stop offset="0" stop-color="#1b2a55"/>
+      <stop offset="1" stop-color="#070a17"/>
+    </radialGradient>
+    <radialGradient id="ball" cx="38%" cy="32%" r="72%">
+      <stop offset="0" stop-color="#c9ffdc"/>
+      <stop offset="0.32" stop-color="#1fc46f"/>
+      <stop offset="1" stop-color="#042b1c"/>
+    </radialGradient>
+    <radialGradient id="shine" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#fff"/>
+      <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="512" height="512" fill="url(#bg)"/>
+  <circle cx="256" cy="262" r="176" fill="#4dffa0" opacity="0.16"/>
+  <circle cx="256" cy="256" r="150" fill="url(#ball)"/>
+  <path d="M150 300c60-70 150-90 222-40" fill="none" stroke="#e4ff8f" stroke-width="16" stroke-linecap="round" opacity="0.55"/>
+  <ellipse cx="206" cy="190" rx="46" ry="34" fill="url(#shine)" transform="rotate(-28 206 190)"/>
+</svg>
